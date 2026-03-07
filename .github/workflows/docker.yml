@@ -142,7 +142,7 @@ jobs:
 
       - name: Docker metadata (API)
         id: meta_api
-        uses: docker/metadata-action@c299e40c65443455700f0fdfc63efafe5b349051 # v5.9.1
+        uses: docker/metadata-action@030e881283bb7a6894de51c315a6bfe6a94e05cf # v5.9.1
         with:
           images: ghcr.io/${{ steps.owner.outputs.value }}/advanceddevsample-api
           tags: |
@@ -153,7 +153,7 @@ jobs:
 
       - name: Docker metadata (Frontend)
         id: meta_frontend
-        uses: docker/metadata-action@c299e40c65443455700f0fdfc63efafe5b349051 # v5.9.1
+        uses: docker/metadata-action@030e881283bb7a6894de51c315a6bfe6a94e05cf # v5.9.1
         with:
           images: ghcr.io/${{ steps.owner.outputs.value }}/advanceddevsample-frontend
           tags: |
